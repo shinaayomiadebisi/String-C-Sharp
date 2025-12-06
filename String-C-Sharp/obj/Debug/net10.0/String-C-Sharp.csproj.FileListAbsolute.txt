@@ -1,0 +1,14 @@
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/bin/Debug/net10.0/String-C-Sharp
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/bin/Debug/net10.0/String-C-Sharp.deps.json
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/bin/Debug/net10.0/String-C-Sharp.runtimeconfig.json
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/bin/Debug/net10.0/String-C-Sharp.dll
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/bin/Debug/net10.0/String-C-Sharp.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/obj/Debug/net10.0/String-C-Sharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/obj/Debug/net10.0/String-C-Sharp.AssemblyInfoInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/obj/Debug/net10.0/String-C-Sharp.AssemblyInfo.cs
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/obj/Debug/net10.0/String-C-Sharp.csproj.CoreCompileInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/obj/Debug/net10.0/String-C-Sharp.dll
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/obj/Debug/net10.0/refint/String-C-Sharp.dll
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/obj/Debug/net10.0/String-C-Sharp.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/obj/Debug/net10.0/String-C-Sharp.genruntimeconfig.cache
+/Users/mac/Documents/Portfolio/Backend/C#/String-C-Sharp/String-C-Sharp/obj/Debug/net10.0/ref/String-C-Sharp.dll
